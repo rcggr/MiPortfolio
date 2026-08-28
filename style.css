@@ -1,0 +1,167 @@
+/* =========================
+   ESTILOS GENERALES
+   ========================= */
+
+   html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #212529;
+    background-color: #ffffff;
+}
+
+
+/* =========================
+   NAVBAR
+   ========================= */
+
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar-brand {
+    font-weight: bold;
+    font-size: 1.3rem;
+}
+
+.nav-link {
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: #8ec5ff !important;
+}
+
+
+/* =========================
+   PRESENTACIÓN
+   ========================= */
+
+#inicio {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+}
+
+#inicio img {
+    width: 280px;
+    height: 280px;
+    object-fit: cover;
+    border: 5px solid #0d6efd;
+}
+
+
+/* =========================
+   SOBRE MÍ
+   ========================= */
+
+#sobre-mi {
+    background-color: #f8f9fa;
+}
+
+#sobre-mi .card {
+    border: none;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+#sobre-mi .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12) !important;
+}
+
+
+/* =========================
+   HABILIDADES
+   ========================= */
+
+#habilidades .card {
+    border: none;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+#habilidades .card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15) !important;
+}
+
+
+/* =========================
+   EDUCACIÓN
+   ========================= */
+
+#educacion {
+    background-color: #f8f9fa;
+}
+
+.table {
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+
+/* =========================
+   CONTACTO
+   ========================= */
+
+#contacto {
+    background-color: #ffffff;
+}
+
+#contacto form {
+    background-color: #f8f9fa;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+#contacto .form-control,
+#contacto .form-select {
+    border-radius: 8px;
+}
+
+#contacto .form-control:focus,
+#contacto .form-select:focus {
+    border-color: #0d6efd;
+    box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.15);
+}
+
+
+/* =========================
+   FOOTER
+   ========================= */
+
+footer {
+    margin-top: 0;
+}
+
+footer a {
+    transition: 0.3s;
+}
+
+footer a:hover {
+    color: #8ec5ff !important;
+}
+
+
+/* =========================
+   RESPONSIVE
+   ========================= */
+
+@media (max-width: 767px) {
+
+    #inicio {
+        min-height: auto;
+        padding-top: 60px;
+        padding-bottom: 60px;
+    }
+
+    #inicio img {
+        width: 220px;
+        height: 220px;
+    }
+
+}
